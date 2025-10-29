@@ -1,0 +1,25 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# MLflow artifacts
+mlruns/
+mlartifacts/
+
+# Logs and outputs
+*.log
+*.out
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# TensorFlow checkpoints
+*.ckpt
+checkpoint/
+
+# Model files
+*.pkl
+*.h5
